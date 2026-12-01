@@ -33,7 +33,7 @@ jobs:
       # Pages must be enabled once in Settings -> Pages -> Source: GitHub Actions.
       # Until then the demo is built and tested but not deployed.
       - id: pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
         continue-on-error: true
       - if: steps.pages.outcome != 'success'
         run: echo "::warning::GitHub Pages is not enabled for this repository. Enable it in Settings -> Pages (Source - GitHub Actions) to deploy the demo."
